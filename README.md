@@ -54,3 +54,7 @@ Preview locally with `python -m http.server 8000`, then visit `http://localhost:
 ## Important privacy checks
 
 Never upload `.env` files, API keys, passwords, PINs, TOTP secrets, employer-owned code, confidential research data, brokerage account details, or material you do not have permission to publish.
+
+## Resume updates
+
+The Resume section in index.html links to assets/images/Resume.pdf and the supplied Overleaf project. Overleaf changes do not automatically update the PDF; export and replace it before publishing. Use RESUME_SECTIONS.md as a local content bank for tailoring applications.
